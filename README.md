@@ -1,6 +1,7 @@
 # Predicting Diabetes from Routine Health Data
 
-**Live app:** <PASTE YOUR STREAMLIT URL HERE>
+**Live app:** 
+https://sugarsweet.streamlit.app/
 
 A machine-learning project that predicts whether a patient has diabetes from demographics,
 body measurements, routine blood tests, family history, health conditions and lifestyle.
